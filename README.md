@@ -23,8 +23,16 @@ A transparent, reproducible Python workflow connecting **Probabilistic Seismic H
 
 ## Quick Start
 
-```bash
-pip install -r requirements.txt
+
+```python
+from psha_gmpe import run_logic_tree_psha
+from fragility_risk_oq import build_benchmark_fragility_suite, convolve_hazard_and_fragility
+
+psha = run_logic_tree_psha(vs30_ms=400.0)
+fragilities, _ = build_benchmark_fragility_suite(seed=2026)
+risk = convolve_hazard_and_fragility(psha["im_levels"], psha["mean_rate"], fragilities)
+print(f"475-yr Sa={psha['sa_475_g']:.2f} g | Total EALR={risk['total_ealr_pct']:.3f}% / yr")
+``` install -r requirements.txt
 python run_workflow.py
 pytest -v
 ```
