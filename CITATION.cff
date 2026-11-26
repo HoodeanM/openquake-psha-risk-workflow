@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "OpenQuake-Compatible PSHA, MLE Fragility & Seismic Risk Workflow (Python)"
+message: "If you use this workflow in your research or teaching, please cite this repository."
+type: software
+authors:
+  - given-names: Hoodean
+    family-names: Malekzadeh
+    orcid: "https://orcid.org/0000-0001-6873-640X"
+    affiliation: "International Institute of Earthquake Engineering and Seismology (IIEES)"
+repository-code: "https://github.com/HoodeanM/openquake-psha-risk-workflow"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-26"
+keywords:
+  - PSHA
+  - OpenQuake
+  - NRML
+  - seismic-hazard
+  - fragility-analysis
+  - seismic-risk

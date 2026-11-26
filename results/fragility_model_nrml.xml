@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<nrml xmlns="http://openquake.org/xmlns/nrml/0.5">
+  <fragilityModel id="RC_Benchmark_Fragility" assetCategory="buildings" lossCategory="structural">
+    <description>MLE-fitted lognormal fragility model exported for OpenQuake Engine.</description>
+    <limitStates>Slight Moderate Extensive Complete</limitStates>
+    <fragilityFunction id="CR/LFM/H:4" format="continuous" shape="logncdf">
+      <imls imt="SA(0.5)" minIML="0.02" maxIML="2.50"/>
+      <param ls="Slight" mean="0.1809" stddev="0.3693"/>
+      <param ls="Moderate" mean="0.3212" stddev="0.5343"/>
+      <param ls="Extensive" mean="0.5432" stddev="0.3991"/>
+      <param ls="Complete" mean="0.9303" stddev="0.5302"/>
+    </fragilityFunction>
+  </fragilityModel>
+</nrml>
