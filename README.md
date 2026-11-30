@@ -15,11 +15,9 @@ A transparent, reproducible Python workflow connecting **Probabilistic Seismic H
 
 ## Results
 
-### Logic-Tree PSHA Hazard Curves & 475-Year $M_w$–$R_{rup}$ Disaggregation
-![PSHA Hazard and Disaggregation](results/psha_hazard_and_disagg.png)
-
-### MLE Fragility Curves & Convolved Annual Seismic Risk (EALR)
-![Fragility and Risk](results/fragility_and_risk.png)
+This illustrative computational benchmark is
+undergoing further numerical verification and
+OpenQuake Engine compatibility assessment.
 
 ## Quick Start
 
